@@ -8,7 +8,7 @@ This hook script uses the nsupdate utility from the bind package to solve dns-01
 #!/usr/bin/env bash
 
 #
-# Example how to deploy a DNS challange using nsupdate
+# Example how to deploy a DNS challenge using nsupdate
 #
 
 set -e
