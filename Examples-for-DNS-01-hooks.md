@@ -23,3 +23,4 @@ Here are some examples on how to implement DNS-01 challenge hooks:
 - [PowerDns (bash script)](https://github.com/antoiner77/letsencrypt.sh-pdns)
 - [OVH API (python)](https://github.com/antoiner77/letsencrypt.sh-ovh) - [How-To](https://ungeek.fr/letsencrypt-api-ovh/) (in french)
 - [TransIP API(php)](https://github.com/sigio/letsencrypt.sh-transip-api-dns-validator)
+- [Certzure](https://github.com/bviktor/certzure) (Java) - hook for Azure DNS
