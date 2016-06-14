@@ -16,20 +16,16 @@ set -u
 set -o pipefail
 umask 077
 
-updatefile="$(mktemp)"
-
 NSUPDATE="nsupdate -k /path/to/Kdnsupdatekey.private"
 done="no"
 
 if [[ "$1" = "deploy_challenge" ]]; then
-    printf "update add _acme-challenge.%s. 300 in TXT \"%s\"\n\n" "${2}" "${4}" > "${updatefile}"
-    $NSUPDATE "${updatefile}"
+    printf "update add _acme-challenge.%s. 300 in TXT \"%s\"\n\n" "${2}" "${4}" | $NSUPDATE
     done="yes"
 fi
 
 if [[ "$1" = "clean_challenge" ]]; then
-    printf "update delete _acme-challenge.%s. 300 in TXT \"%s\"\n\n" "${2}" "${4}" > "${updatefile}"
-    $NSUPDATE "${updatefile}"
+    printf "update delete _acme-challenge.%s. 300 in TXT \"%s\"\n\n" "${2}" "${4}" | $NSUPDATE
     done="yes"
 fi
 
@@ -37,8 +33,6 @@ if [[ "${1}" = "deploy_cert" ]]; then
     # do nothing for now
     done="yes"
 fi
-
-rm -f "${updatefile}"
 
 if [[ ! "${done}" = "yes" ]]; then
     echo Unkown hook "${1}"
