@@ -28,6 +28,9 @@ case "$1" in
     "deploy_cert")
         # do nothing for now
         ;;
+    "unchanged_cert")
+        # do nothing for now
+        ;;
     *)
         echo Unkown hook "${1}"
         exit 1
