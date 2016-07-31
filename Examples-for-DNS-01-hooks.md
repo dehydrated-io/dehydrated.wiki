@@ -29,3 +29,4 @@ Here are some examples on how to implement DNS-01 challenge hooks:
 - [TransIP API(php)](https://github.com/sigio/letsencrypt.sh-transip-api-dns-validator)
 - [Certzure](https://github.com/bviktor/certzure) (Java) - hook for Azure DNS
 - [iwantmyname](https://github.com/hughdavenport/letsencrypt-iwantmyname-hook) (Ruby) - hook for [iwantmyname](https://iwantmyname.com)
+- [letsencrypt-all-inkl-hook (bash script)](https://github.com/o1oo11oo/letsencrypt-all-inkl-hook) - hook for [ALL-INKL](https://all-inkl.com/)
