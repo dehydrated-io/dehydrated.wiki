@@ -11,3 +11,7 @@
 
 - https://knallisworld.de/blog/2016/02/06/next-level-step-2-renewal-a-la-cron/
 - https://www.21x9.org/letsencrypt-sh/
+
+## French
+
+- http://tutos.tangui.eu.org/2016/08/09/deployer-letsencrypt-sur-debian-jessie/
