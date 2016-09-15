@@ -1,1 +1,1 @@
-Welcome to the letsencrypt.sh wiki!
+Welcome to the dehydrated wiki!
