@@ -32,7 +32,7 @@ case "$1" in
         # do nothing for now
         ;;
     *)
-        echo Unkown hook "${1}"
+        echo Unknown hook "${1}"
         exit 1
         ;;
 esac
