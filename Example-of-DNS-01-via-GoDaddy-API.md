@@ -12,7 +12,6 @@
     domain="<domain>"
     apikey="<apikey>"
     secret="<secret>"
-    TTL=300
     
     case "$1" in
         "deploy_challenge")
