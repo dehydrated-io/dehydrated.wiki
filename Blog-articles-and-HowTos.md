@@ -7,6 +7,7 @@
 - https://alexschroeder.ch/wiki/2016-05-31_letsencrypt.sh_instead
 - https://calomel.org/lets_encrypt_client.html
 - https://b3n.org/intranet-ssl-certificates-using-lets-encrypt-dns-01/
+- [Using Dehydrated with a dynamic IP](https://gist.github.com/alainwolf/001d3a17d09bbb5baacf76b62265af9d)
 
 ## German
 
