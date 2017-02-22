@@ -22,6 +22,7 @@ Here are some examples on how to implement DNS-01 challenge hooks:
     - EasyDNS
     - Gandi
     - LuaDNS
+    - Namecheap
     - NameSilo
     - NS1
     - Pointhq
