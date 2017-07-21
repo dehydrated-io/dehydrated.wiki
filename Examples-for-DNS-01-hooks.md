@@ -38,7 +38,7 @@ Here are some examples on how to implement DNS-01 challenge hooks:
 - [Namecheap (bash script)](https://github.com/wdouglascampbell/letsencrypt_namecheap_dns_api_hook)
 - [PowerDNS (bash script)](https://github.com/antoiner77/letsencrypt.sh-pdns)
 - [PowerDNS API (bash script)](https://github.com/silkeh/pdns_api.sh)
-- [OVH API (python)](https://github.com/antoiner77/letsencrypt.sh-ovh) - [How-To](https://ungeek.fr/letsencrypt-api-ovh/) (in french)
+- [OVH API (python)](https://github.com/Rbeuque74/letsencrypt-ovh-hook) - [How-To](https://ungeek.fr/letsencrypt-api-ovh/) (in french)
 - [TransIP API(php)](https://github.com/sigio/dehydrated-transip-dns-validator)
 - [Certzure](https://github.com/bviktor/certzure) (Java) - hook for Azure DNS
 - [iwantmyname](https://github.com/hughdavenport/letsencrypt-iwantmyname-hook) (Ruby) - hook for [iwantmyname](https://iwantmyname.com)
