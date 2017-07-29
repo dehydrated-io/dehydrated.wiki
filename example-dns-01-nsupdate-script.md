@@ -33,9 +33,14 @@ case "$1" in
     "unchanged_cert")
         # do nothing for now
         ;;
+    "startup_hook")
+        # do nothing for now
+        ;;
+    "exit_hook")
+        # do nothing for now
+        ;;
     *)
-        echo Unknown hook "${1}"
-        exit 1
+        echo "Warning: Unknown hook '$1'"
         ;;
 esac
 
