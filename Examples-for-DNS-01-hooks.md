@@ -54,3 +54,4 @@ Here are some examples on how to implement DNS-01 challenge hooks:
 - [linode-hook (shell script)](https://github.com/ryannoblett/linode-hook) - Shell hook script using curl and jq to manage DNS records on Linode
 - [Servercow (bash script)](https://github.com/andryyy/servercow-dnshook-dehydrated) - Bash script with curl to create challenge responses
 - [FreeIPA hook(python script)](https://github.com/HeMan/ipa-dns-hook) - Python script to manage FreeIPA DNS records.
+- [Hetzner Online - Domain Robot (Python script)](https://github.com/rembik/dehydrated-hetzner-hook) - Python hook script to manage DNS records at [Hetzner](https://www.hetzner.com/registrationrobot?country=us)
