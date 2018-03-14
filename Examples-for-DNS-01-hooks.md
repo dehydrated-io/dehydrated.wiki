@@ -56,4 +56,4 @@ Here are some examples on how to implement DNS-01 challenge hooks:
 - [FreeIPA hook(python script)](https://github.com/HeMan/ipa-dns-hook) - Python script to manage FreeIPA DNS records.
 - [Hetzner Online - Domain Robot (python script)](https://github.com/rembik/dehydrated-hetzner-hook) - Hook for updating DNS records at [Hetzner](https://www.hetzner.com/registrationrobot?country=us)
 - [Loopia API (bash script)](https://github.com/aaff-se/dehydrated-loopia-api-hook) - bash script to update DNS records on [Loopia](https://www.loopia.se) for root and wildcard certificates.
-- [PDD Yandex API (golang)](https://github.com/felicson/pddyandex_dehydrated_hook) - PDD Yandex DNS manage.
+- [PDD Yandex API (golang) ](https://github.com/felicson/pddyandex_dehydrated_hook) - PDD Yandex DNS manage.
