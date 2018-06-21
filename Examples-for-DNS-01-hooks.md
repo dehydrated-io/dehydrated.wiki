@@ -11,24 +11,41 @@ Here are some examples on how to implement DNS-01 challenge hooks:
 - [letsencrypt_acme_dns-01_challenge_hook (bash script)](https://ente.limmat.ch/ftp/pub/software/bash/letsencrypt/) - hook script using nsupdate to publish challenge in bind, verifies the published challenge has propagated to all name servers (GNU userland only)
 - [inwx-acme (bash script)](https://github.com/lukas2511/letsencrypt.sh/wiki/example-dns-01-inwx-hook)
 - [lexicon](https://github.com/AnalogJ/lexicon) - [(bash script)](https://github.com/AnalogJ/lexicon/blob/master/examples/dehydrated.default.sh) - [Setup instructions](http://blog.thesparktree.com/post/138999997429/generating-intranet-and-private-network-ssl) - Supports the following DNS Providers:
-    - AWS Route 53
+    - AuroraDNS
+    - AWS
     - Cloudflare
+    - ClouDNS
     - CloudXNS
+    - Constellix
     - DigitalOcean
     - DNSimple
-    - DNSMadeEasy
+    - DnsMadeEasy
     - DNSPark
     - DNSPod
     - EasyDNS
     - Gandi
+    - Glesys
+    - GoDaddy
+    - Linode
+    - Linode
     - LuaDNS
     - Memset
-    - NameSilo
+    - Namecheap
+    - Namesilo
     - NS1
-    - Pointhq
+    - OnApp
+    - OVH
+    - PointHQ
+    - PowerDNS
+    - Rackspace
     - Rage4
-    - TransIP
+    - Sakura
+    - SoftLayer
+    - Subreg
+    - Transip
+    - Yandex
     - Vultr
+    - Zonomi
 - [DNSMadeEasy (Python script)](https://github.com/alisade/letsencrypt-dnsmadeeasy-hook)
 - [Mythic Beasts (Bash and Perl scripts)](https://github.com/mythic-beasts/letsencrypt-mythic-dns01)
 - [pdns-acme for use with PDNS Manager(Bash script)](https://pdnsmanager.lmitsystems.de/documentation/letsencrypt/)
