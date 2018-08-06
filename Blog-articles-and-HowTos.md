@@ -17,6 +17,8 @@
 - https://bob.gatsmas.de/articles/let-s-encrypt-mit-nginx-und-dehydrated
 - https://knallisworld.de/blog/2016/02/06/next-level-step-2-renewal-a-la-cron/
 - https://www.21x9.org/letsencrypt-sh/
+- https://wiki.freifunk-mwu.de/index.php/Howto/SSL_Zertifikate_mit_Let%27s_Encrypt
+- https://www.laub-home.de/wiki/Let%27s_Encrypt_mit_dehydrated_BASH_Script
 
 ## French
 
