@@ -11,6 +11,7 @@
 - [Let's Encrypt Setup](https://www.aaflalo.me/2016/09/dehydrated-bash-client-lets-encrypt/)
 - [Let's Encrypt Setup with DNS-01](https://www.aaflalo.me/2017/02/lets-encrypt-with-dehydrated-dns-01/)
 - [Dehydrated on Padavan Asus router firmware with nginx](https://github.com/Entware-ng/Entware-ng/wiki/Using-Let's-Encrypt)
+- [DHANE - Dehydrated Authentication of Named Entities](https://github.com/alainwolf/DHANE): A plug-in for dehydrated that create TLSA records in DNS for your certs.
 
 ## German
 
