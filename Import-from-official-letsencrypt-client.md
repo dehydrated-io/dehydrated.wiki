@@ -1,3 +1,5 @@
+**The scripts below have been written back when dehydrated was new and lacked a lot of functionality. They are not maintained anymore and may or may not work with current version of certbot and dehydrated.**
+
 # Import existing certificates
 
 If you want to import your existing certificates from the official letsencrypt client place this script next to `dehydrated` and run it.
