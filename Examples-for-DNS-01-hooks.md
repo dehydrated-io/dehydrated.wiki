@@ -28,6 +28,7 @@ Here are some examples on how to implement DNS-01 challenge hooks:
     - Glesys
     - GoDaddy
     - Hetzner
+    - Hurricane Electric
     - Linode
     - Linode
     - LuaDNS
