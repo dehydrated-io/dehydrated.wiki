@@ -1,4 +1,4 @@
-Here are some examples of how to implement DNS-01 challenge hooks:
+Here are some examples hooks that implement the DNS-01 challenge:
 
 # DNS Providers
 - [All-inkl(bash script)](https://github.com/o1oo11oo/dehydrated-all-inkl-hook) - hook for [ALL-INKL](https://all-inkl.com)
