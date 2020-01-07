@@ -1,3 +1,6 @@
+## Spanish
+- [Devian/Debuan dehydrated guide](https://gitlab.com/venenux/venenux/blob/master/docs/%20VNXDOCS-ALL-debian-lestencryp.md) - January 2020
+
 ## English
 - [Alain Wolf - with auto-created TLSA records on PowerDNS](https://github.com/alainwolf/DHANE) - September 2018
 - [Antoine Aflalo - with DNS-01](https://www.aaflalo.me/2017/02/lets-encrypt-with-dehydrated-dns-01/) - February 2017
