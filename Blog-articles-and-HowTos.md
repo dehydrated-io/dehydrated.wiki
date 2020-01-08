@@ -2,6 +2,7 @@
 - [Devian/Debuan dehydrated guide](https://gitlab.com/venenux/venenux/blob/master/docs/%20VNXDOCS-ALL-debian-lestencryp.md) - January 2020
 
 ## English
+- [Let's Encrypt: how to use DeVian dehydrated for many services as mail, web, etc](https://qgqlochekone.blogspot.com/2020/01/lets-encrypt-how-to-use-devian.html) - January 2020
 - [Alain Wolf - with auto-created TLSA records on PowerDNS](https://github.com/alainwolf/DHANE) - September 2018
 - [Antoine Aflalo - with DNS-01](https://www.aaflalo.me/2017/02/lets-encrypt-with-dehydrated-dns-01/) - February 2017
 - [Entware-NG - with OpenWRT and Nginx on Asus Router](https://github.com/Entware-ng/Entware-ng/wiki/Using-Let's-Encrypt) - February 2017
