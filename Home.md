@@ -19,6 +19,7 @@ If you would like to use dehydrated, the community has already created many hook
 - [dnspython-hook (python)](https://github.com/eferdman/dnspython-hook) - uses the [dnspython](http://www.dnspython.org) API
 - [DuckDNS (bash script)](https://github.com/walcony/letsencrypt-DuckDNS-hook)
 - [FreeIPA hook(python script)](https://github.com/HeMan/ipa-dns-hook) - Python script to manage FreeIPA DNS records.
+- [Freenom hook (bash)](https://github.com/jenrus00/freenom-hook) - Bash script to manage Freenom DNS records.
 - [Godaddy DNS (python3 script)](https://github.com/josteink/le-godaddy-dns)
 - [Godaddy DNS (bash script)](https://github.com/walcony/letsencrypt-GoDaddy-hook)
 - [Google Cloud (bash script)](https://github.com/spfguru/dehydrated4googlecloud) - DNS & HTTPS load balancers
