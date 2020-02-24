@@ -1,5 +1,5 @@
 ## Spanish
-- [Devian/Debuan dehydrated guide](https://gitlab.com/venenux/venenux/blob/master/docs/%20VNXDOCS-ALL-debian-lestencryp.md) - January 2020
+- [Devian/Debuan dehydrated guide](https://venenux.github.io/venenux/VNXDOCS-ALL-debian-lestencryp.html) - January 2020
 
 ## English
 - [Let's Encrypt: how to use DeVian dehydrated for many services as mail, web, etc](https://qgqlochekone.blogspot.com/2020/01/lets-encrypt-how-to-use-devian.html) - January 2020
