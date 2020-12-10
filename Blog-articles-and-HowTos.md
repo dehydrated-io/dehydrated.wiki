@@ -1,8 +1,6 @@
-## Spanish
-- [Devian/Debuan dehydrated guide](https://venenux.github.io/venenux/VNXDOCS-ALL-debian-lestencryp.html) - January 2020
-
 ## English
-- [Let's Encrypt: how to use DeVian dehydrated for many services as mail, web, etc](https://qgqlochekone.blogspot.com/2020/01/lets-encrypt-how-to-use-devian.html) - January 2020
+
+- [McKAY brothers - DeVian for many services](https://qgqlochekone.blogspot.com/2020/01/lets-encrypt-how-to-use-devian.html) - January 2020
 - [Alain Wolf - with auto-created TLSA records on PowerDNS](https://github.com/alainwolf/DHANE) - September 2018
 - [Antoine Aflalo - with DNS-01](https://www.aaflalo.me/2017/02/lets-encrypt-with-dehydrated-dns-01/) - February 2017
 - [Entware-NG - with OpenWRT and Nginx on Asus Router](https://github.com/Entware-ng/Entware-ng/wiki/Using-Let's-Encrypt) - February 2017
@@ -15,6 +13,12 @@
 - [Alex Schröder - Instead of Certbot](https://alexschroeder.ch/wiki/2016-05-31_letsencrypt.sh_instead) - May 2016
 - [Andreas Gohr - on Debian with Apache](https://www.splitbrain.org/blog/2016-05/14-simple_letsencrypt_on_debian_apache) - May 2016
 - [Bernd Zeimetz - as Puppet Module](https://bzed.de/post/2016/02/bzed-letsencrypt_puppet_module/) - February 2016
+
+
+## Español
+
+- [VenenuX - Para Devuan y Debian](https://venenux.github.io/venenux/VNXDOCS-ALL-debian-lestencryp.html) - Enero de 2020
+
 
 ## Deutsch
 
