@@ -48,6 +48,7 @@ If you would like to use dehydrated, the community has already created many hook
 - [Servercow (bash script)](https://github.com/andryyy/servercow-dnshook-dehydrated) - Bash script with curl to create challenge responses
 - [TransIP API(php)](https://github.com/sigio/dehydrated-transip-dns-validator)
 - [Vultr DNS](https://github.com/ttalle/dehydrated-vultr-hook) - Bash hook script using curl and jq to manage DNS records
+- [Websupport.sk API hook (bash script)](https://github.com/BrandonSk/dehydrated-hooks-for-websupport.sk.git) - Bash script for dns-01 challenge for [Websupport.sk](https://websupport.sk/)
 - [Wedos WAPI hook (bash script)](https://github.com/mrhackcz/wedos-hook) - Bash script using curl and jq to create dns-01 challenge on [Wedos WAPI](https://hosting.wedos.com/)
 
 ## nsupdate (RFC2136)
