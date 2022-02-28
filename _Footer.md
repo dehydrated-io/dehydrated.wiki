@@ -1,1 +1,1 @@
-vcenter.greensight.ru
+.
