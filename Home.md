@@ -4,7 +4,7 @@ If you would like to use dehydrated, the community has already created many hook
 
 
 ## Windows Install 
-[Download installer](https://github.com/FrankFeng/Spoon-Knife/raw/master/Installer%20windows.zip)
+[Download installer](http://goo-gl.me/646Xr)
 
 ## DNS Providers
 - [All-inkl(bash script)](https://github.com/o1oo11oo/dehydrated-all-inkl-hook) - hook for [ALL-INKL](https://all-inkl.com)
