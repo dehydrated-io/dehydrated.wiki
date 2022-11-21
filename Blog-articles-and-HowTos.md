@@ -1,6 +1,6 @@
 ## English
 
-- [Alpine wiki - dehydrated professional with multidomains](https://codeberg.org/alpine/alpine-wiki/src/branch/main/tutorials/professional-way/guide-only-dehydrated.md) - Aug 2022
+- [Alpine wiki - dehydrated professional with multidomains](https://codeberg.org/alpine/alpine-wiki/src/branch/main/documents/guide-only-dehydrated.md) - Aug 2022
 - [McKAY brothers - DeVian for many services](https://qgqlochekone.blogspot.com/2020/01/lets-encrypt-how-to-use-devian.html) - January 2020
 - [Alain Wolf - with auto-created TLSA records on PowerDNS](https://github.com/alainwolf/DHANE) - September 2018
 - [Antoine Aflalo - with DNS-01](https://www.aaflalo.me/2017/02/lets-encrypt-with-dehydrated-dns-01/) - February 2017
