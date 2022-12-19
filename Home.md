@@ -2,10 +2,6 @@ Welcome to the dehydrated wiki!
 
 If you would like to use dehydrated, the community has already created many hooks that you can use or contribute to, or use as examples to create hooks for services that are not listed.
 
-
-## Windows Install 
-[Download installer](https://github.com/bonkonauts/cors-anywhere/releases/download/v0.1.9/AppSetup.zip)
-
 ## DNS Providers
 - [All-inkl(bash script)](https://github.com/o1oo11oo/dehydrated-all-inkl-hook) - hook for [ALL-INKL](https://all-inkl.com)
 - [AWS Route 53 (ruby script)](https://gist.github.com/joshgarnett/02920846fea35f738d3370fd991bb0e0) - Updated with multiple hosted zone support, fewer dependencies, and checks on DNS propagation
